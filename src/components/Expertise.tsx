@@ -1,37 +1,37 @@
 import React from "react";
 import '@fortawesome/free-regular-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faDatabase, faChartLine, faCode } from '@fortawesome/free-solid-svg-icons';
+import { faCode, faRobot, faMobileAlt } from '@fortawesome/free-solid-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
-const dataAnalysisTools = [
+const frontendSkills = [
+    "React",
+    "Next.js",
+    "React Native",
+    "TypeScript",
+    "JavaScript"
+];
+
+const backendSkills = [
+    "Node.js",
+    "NestJS",
+    "Express.js",
+    "MongoDB",
+    "PostgreSQL",
+    "Supabase"
+];
+
+const aiMlSkills = [
     "Python",
-    "SQL",
-    "R",
-    "MATLAB",
-    "Golang",
-    "Tableau",
-    "Power BI",
-    "Excel",
-    "SPSS"
-];
-
-const technicalSkills = [
-    "Requirements Gathering",
-    "Data Flow Analysis",
-    "Report Writing",
-    "Technical Documentation",
-    "Statistical Modeling"
-];
-
-const softSkills = [
-    "Communication",
-    "Teamwork",
-    "Problem Solving",
-    "Stakeholder Management",
-    "Data Exploration",
-    "Health Care Analytics"
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Linux",
+    "Nginx"
 ];
 
 function Expertise() {
@@ -41,12 +41,12 @@ function Expertise() {
             <h1>Expertise</h1>
             <div className="skills-grid">
                 <div className="skill">
-                    <FontAwesomeIcon icon={faDatabase} size="3x"/>
-                    <h3>Data Analysis</h3>
-                    <p>Strong expertise in quantitative and qualitative analysis, statistical modeling, and data exploration. Experienced in collecting, analyzing, and interpreting complex datasets.</p>
+                    <FontAwesomeIcon icon={faMobileAlt} size="3x"/>
+                    <h3>Web & Mobile Applications</h3>
+                    <p>Building modern, responsive web and mobile applications with a focus on user experience and performance. Experienced in cross-platform development.</p>
                     <div className="flex-chips">
-                        <span className="chip-title">Tools & Technologies:</span>
-                        {dataAnalysisTools.map((label, index) => (
+                        <span className="chip-title">Frontend:</span>
+                        {frontendSkills.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>
@@ -54,23 +54,23 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faCode} size="3x"/>
-                    <h3>Technical Documentation</h3>
-                    <p>Proven experience in drafting technical documentation, requirements gathering, and data flow analysis. Expert in creating comprehensive reports and documentation.</p>
+                    <h3>Full-Stack Development</h3>
+                    <p>Designing and implementing scalable backend services and APIs. Proficient in database design, authentication, and deployment strategies.</p>
                     <div className="flex-chips">
-                        <span className="chip-title">Skills:</span>
-                        {technicalSkills.map((label, index) => (
+                        <span className="chip-title">Backend & Database:</span>
+                        {backendSkills.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>
                 </div>
 
                 <div className="skill">
-                    <FontAwesomeIcon icon={faChartLine} size="3x"/>
-                    <h3>Professional Skills</h3>
-                    <p>Strong background in health care data analytics and operational data platforms. Excellent communication and problem-solving abilities with focus on stakeholder management.</p>
+                    <FontAwesomeIcon icon={faRobot} size="3x"/>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Exploring artificial intelligence and machine learning concepts. Building models, analyzing data, and experimenting with open-source AI tools and frameworks.</p>
                     <div className="flex-chips">
-                        <span className="chip-title">Competencies:</span>
-                        {softSkills.map((label, index) => (
+                        <span className="chip-title">AI/ML & Tools:</span>
+                        {aiMlSkills.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>
