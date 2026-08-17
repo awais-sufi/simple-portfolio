@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/my-portfolio-new/static/css/main.b97d3411.css",
+    "main.js": "/my-portfolio-new/static/js/main.08f6de2d.js",
+    "static/js/453.93be3a96.chunk.js": "/my-portfolio-new/static/js/453.93be3a96.chunk.js",
+    "static/media/customer-segmentation.png": "/my-portfolio-new/static/media/customer-segmentation.823a18e10041e07d5c6a.png",
+    "static/media/bg-light.png": "/my-portfolio-new/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/air-quality.png": "/my-portfolio-new/static/media/air-quality.6308083a00639c03279b.png",
+    "static/media/bankruptcy-poland.png": "/my-portfolio-new/static/media/bankruptcy-poland.6e4d8f2384e1d6fa35c9.png",
+    "static/media/bg-dark.png": "/my-portfolio-new/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/electric-moped.png": "/my-portfolio-new/static/media/electric-moped.c1f4c75ae9ea6520281e.png",
+    "static/media/housing-buenos-aires.png": "/my-portfolio-new/static/media/housing-buenos-aires.6c02c2f2b6176b65aafd.png",
+    "static/media/housing-mexico.png": "/my-portfolio-new/static/media/housing-mexico.097d4c9ee84e44dfd554.png",
+    "static/media/earthquake-nepal.png": "/my-portfolio-new/static/media/earthquake-nepal.d7c2a555ff19b9b99a69.png",
+    "static/media/handwashing.png": "/my-portfolio-new/static/media/handwashing.c4f4a345aad46537ae7b.png",
+    "static/media/ab-testing.png": "/my-portfolio-new/static/media/ab-testing.c2b915f63c8ac4f7c0cb.png",
+    "static/media/product-analysis.png": "/my-portfolio-new/static/media/product-analysis.b8b9d6fdfe7673e7de46.png",
+    "static/media/profile.jpg": "/my-portfolio-new/static/media/profile.3adb7d7d18bd80ca233a.jpg",
+    "index.html": "/my-portfolio-new/index.html",
+    "main.b97d3411.css.map": "/my-portfolio-new/static/css/main.b97d3411.css.map",
+    "main.08f6de2d.js.map": "/my-portfolio-new/static/js/main.08f6de2d.js.map",
+    "453.93be3a96.chunk.js.map": "/my-portfolio-new/static/js/453.93be3a96.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b97d3411.css",
+    "static/js/main.08f6de2d.js"
+  ]
+}
