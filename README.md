@@ -1,14 +1,12 @@
-# Developer Portfolio Template 🚀
+# Awais Ali - Developer Portfolio 🚀
 
 /![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 ## What is this?
 
-This simple portfolio template is designed to showcase your past projects, career history, skill sets, and more.
+This is my personal portfolio website showcasing my projects, career history, skill sets, and more.
 
-
-**This template is free to use, and no attribution is required.** You can fork or download this repository to customize it for your own use. Please don't forget to leave a ⭐ if you like this portfolio!
-
+I'm a **Software Engineer · Full-Stack Developer · AI/ML Enthusiast** who builds modern web & mobile applications and enjoys exploring AI, Machine Learning, and open source.
 
 ## Features
 
@@ -17,6 +15,14 @@ This simple portfolio template is designed to showcase your past projects, caree
 ✅ Supports both dark and light modes  
 ✅ Highly customizable multi-component layout  
 ✅ Built with modern technologies (React, TypeScript, JavaScript, and SCSS)  
+
+## Tech Stack
+
+**Frontend:** React · Next.js · React Native · TypeScript · JavaScript  
+**Backend:** Node.js · NestJS · Express.js  
+**Database:** MongoDB · PostgreSQL · Supabase  
+**AI/ML:** Python · Pandas · NumPy · Scikit-learn  
+**Tools:** Git · GitHub · Docker · Linux · Nginx  
 
 ## Quick Setup
 
@@ -48,19 +54,23 @@ If you are interested in creating a mockup image like the ones from the personal
 
 ## Deployment
 
-You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/), [Render](https://render.com/), [Heroku](https://www.heroku.com/)) for deployment. One of the easiest ways to host this portfolio is using GitHub Pages. Follow the instructions below for a production deploy.
+You can deploy this portfolio to Vercel, Netlify, Render, or GitHub Pages.
 
-1. **Set Up GitHub Repository**
+### Deploy to Vercel
 
-    Create a new repository on GitHub for your portfolio app.
+1. Push this repository to GitHub.
+2. Import the repository in the [Vercel dashboard](https://vercel.com/new).
+3. Vercel will auto-detect the Create React App setup and deploy it.
 
-2. **Configure `package.json`**
+### Deploy to GitHub Pages
 
-    Edit the following properties in your `package.json` file:
+1. **Configure `package.json`**
+
+    Edit the `homepage` property in your `package.json` file:
 
     ```json
     {
-        "homepage": "https://yourusername.github.io/your-repo-name",
+        "homepage": "https://awais-sufi.github.io/my-portfolio-new",
         "scripts": {
             "predeploy": "npm run build",
             "deploy": "gh-pages -d build",
@@ -69,9 +79,7 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
     }
     ```
 
-    Replace `yourusername` with your GitHub username and `your-repo-name` with the name of your GitHub repository.
-
-3. **Deploy to GitHub Pages**
+2. **Deploy to GitHub Pages**
 
     Run the following command to deploy your app:
 
@@ -79,6 +87,14 @@ You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/)
     npm run deploy
     ```
 
-4. **Access Your Deployed App**
+3. **Access Your Deployed App**
 
-    After successfully deploying, you can access your app at `https://yourusername.github.io/your-repo-name`.
+    After successfully deploying, you can access your app at `https://awais-sufi.github.io/my-portfolio-new`.
+
+## Connect
+
+- **GitHub:** [awais-sufi](https://github.com/awais-sufi)
+- **LinkedIn:** [awaisali-exe1](https://www.linkedin.com/in/awaisali-exe1)
+- **Email:** awais6javaid@gmail.com
+
+⭐ If you find something interesting here, feel free to follow along.
